@@ -27,7 +27,7 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 |---|---|
 | [Cloud Kitchen Analysis](https://github.com/NikitaChauhan01/Cloud-Kitchen) | Cloud kitchen market and business analysis |
 | [Amazon Ads Performance](https://github.com/NikitaChauhan01/Amazon-Ads-Performance-Analysis) | Advertising performance analysis |
-| [Loyalty Points Analysis](https://github.com/NikitaChauhan01/Loyalty-Points-Analysis) | Customer loyalty and points analysis |
+| [Loyalty Points Analysis](https://github.com/NikitaChauhan01/Loyalty-Points-Analysis-) | Customer loyalty and points analysis |
 
 ## 📈 Data Analytics & Business Intelligence
 
