@@ -66,12 +66,14 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 
 ---
 
+
 ## 📫 Connect With Me
 
+- **LinkedIn:** [Nikita Chauhan](https://www.linkedin.com/in/nikita-chauhan-873875331/)
+- **Portfolio:** [Visit My Portfolio](https://nikitachauhanportfolio.vercel.app/)
 - **GitHub:** [NikitaChauhan01](https://github.com/NikitaChauhan01)
-- **LinkedIn:** Add your LinkedIn profile URL here
-- **Portfolio:** Add your live portfolio URL here
 
 ---
 
 ⭐ Thanks for visiting my profile!
+
