@@ -59,10 +59,7 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 | [Payload Obfuscation Framework](https://github.com/NikitaChauhan01/payload-obfuscation-framework) | Security research framework |
 | [USB Monitoring Framework](https://github.com/NikitaChauhan01/usb-monitoring-framework) | USB activity monitoring |
 
-## 🌐 Portfolio
 
-- [Data Analyst Portfolio](https://github.com/NikitaChauhan01/nikita-data-analyst-portfolio)
-- [Personal Portfolio](https://github.com/NikitaChauhan01/nikita-portfolio)
 
 ---
 
