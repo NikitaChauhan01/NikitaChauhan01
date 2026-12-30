@@ -47,14 +47,6 @@ I enjoy exploring data, developing interactive dashboards, working with database
 
 **Other Tools:** PySpark (Basic), Flask, VS Code, Google Sheets, Amazon SageMaker, Amazon QuickSight.
 
----
-
-## 💼 Professional Experience
-
-**Analyst – AI/LLM (CFTE) | Innodata Inc.**
-
-- Working in AI/LLM-related analytical workflows.
-- Contributing to model evaluation and AI data-related processes.
 
 ---
 
@@ -98,12 +90,7 @@ I enjoy exploring data, developing interactive dashboards, working with database
 | [Payload Obfuscation Framework](https://github.com/NikitaChauhan01/payload-obfuscation-framework) | Security research framework |
 | [USB Monitoring Framework](https://github.com/NikitaChauhan01/usb-monitoring-framework) | USB activity monitoring |
 
----
 
-## 🎓 Education
-
-- **Master of Computer Applications (MCA)** – NIMS University
-- **B.Sc. (Hons.) Mathematics** – University of Delhi
 
 ---
 
