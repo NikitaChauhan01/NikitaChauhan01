@@ -1,11 +1,10 @@
-
 # Hi, I'm Nikita Chauhan 👋
 
 ### Data Analyst | Business Analyst | AI & Analytics Enthusiast
 
-MCA graduate with a background in Mathematics, passionate about transforming data into meaningful insights and building analytical solutions.
+MCA graduate with a background in Mathematics, passionate about transforming data into meaningful insights, solving business problems, and building data-driven analytical solutions.
 
-I enjoy working with data, solving business problems, creating dashboards, and exploring Machine Learning and AI/LLM applications.
+I enjoy exploring data, developing interactive dashboards, working with databases, and applying Machine Learning and AI/LLM technologies to real-world problems.
 
 ---
 
@@ -21,6 +20,7 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
+![DAX](https://img.shields.io/badge/DAX-4479A1?style=for-the-badge&logo=powerbi&logoColor=white)
 
 ### 🗄️ Databases & Data Engineering
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -28,17 +28,33 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 ![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
 ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
 
-### 🤖 Machine Learning & AI
+**Concepts:** SQL Joins, CTEs, Window Functions, Query Optimization, Data Modeling, ETL Pipelines.
+
+### 🤖 Machine Learning, AI & Data Science
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-### ☁️ Cloud & Tools
+**Concepts:** Exploratory Data Analysis, Data Cleaning, Data Wrangling, Predictive Analytics, NLP, Statistical Analysis, Classification and Regression.
+
+### ☁️ Cloud, Development & Tools
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
+**Other Tools:** PySpark (Basic), Flask, VS Code, Google Sheets, Amazon SageMaker, Amazon QuickSight.
+
+---
+
+## 💼 Professional Experience
+
+**Analyst – AI/LLM (CFTE) | Innodata Inc.**
+
+- Working in AI/LLM-related analytical workflows.
+- Contributing to model evaluation and AI data-related processes.
 
 ---
 
@@ -54,22 +70,24 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 
 | Project | Description |
 |---|---|
-| [Sales Analysis](https://github.com/NikitaChauhan01/sales---analysis) | Sales performance and business insights |
+| [PayNest – Payment Analytics Capstone](https://github.com/NikitaChauhan01/PayNest) | End-to-end payment analytics using BigQuery, SQL, Python, Excel, and Power BI to analyse transaction performance, payment failures, merchant behaviour, and settlement gaps. |
+| [Sales Analysis](https://github.com/NikitaChauhan01/sales---analysis) | Sales performance analysis and business insights |
 | [Customer Churn Analysis](https://github.com/NikitaChauhan01/customer-churn-analysis) | Customer churn analysis and prediction |
-| [Mental Health Platform Analytics](https://github.com/NikitaChauhan01/Mental-Health-Platform-Analytics) | Platform metrics and user behaviour analysis |
+| [Mental Health Platform Analytics](https://github.com/NikitaChauhan01/Mental-Health-Platform-Analytics) | Platform metrics, cohort analysis, and user behaviour |
 | [Hyperliquid Sentiment Analysis](https://github.com/NikitaChauhan01/hyperliquid-sentiment-analysis) | Market sentiment and trader performance analysis |
 
-## 🐍 Python & Development Projects
+## 🧩 Application Development & Systems
 
 | Project | Description |
 |---|---|
+| [DeskFlow – Multi-Tenant Booking Desk](https://github.com/NikitaChauhan01/deskflow-multi-tenant-booking-desk) | Multi-tenant booking application focused on booking workflows and tenant isolation |
 | [Task Management System](https://github.com/NikitaChauhan01/task-management-system) | Task management application |
 
 ## 🤖 Machine Learning & Predictive Analytics
 
 | Project | Description |
 |---|---|
-| [Customer Churn Analysis](https://github.com/NikitaChauhan01/customer-churn-analysis) | Customer churn prediction project |
+| [Customer Churn Analysis](https://github.com/NikitaChauhan01/customer-churn-analysis) | Machine learning-based customer churn prediction |
 
 ## 🔐 Cybersecurity Projects
 
@@ -80,10 +98,14 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 | [Payload Obfuscation Framework](https://github.com/NikitaChauhan01/payload-obfuscation-framework) | Security research framework |
 | [USB Monitoring Framework](https://github.com/NikitaChauhan01/usb-monitoring-framework) | USB activity monitoring |
 
-
-
 ---
 
+## 🎓 Education
+
+- **Master of Computer Applications (MCA)** – NIMS University
+- **B.Sc. (Hons.) Mathematics** – University of Delhi
+
+---
 
 ## 📫 Connect With Me
 
@@ -93,5 +115,4 @@ I enjoy working with data, solving business problems, creating dashboards, and e
 
 ---
 
-⭐ Thanks for visiting my profile!
-
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
